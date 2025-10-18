@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/handlebars@4.7.8/dist/handlebars.min.js"></script>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+
+body {
+  background: #f8f9fa;
+  color: #212529;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.btn {
+  background:#495057;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 20px 0;
+}
+
+.btn:hover {
+  background:#212529;
+  transform: scale(1.05);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.js-card-container {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+  padding: 10px;
+}
+
+.js-card-container > div {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.js-card-container > div:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.post-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #343a40;
+}
+
+p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #495057;
+}
+</style>
+</head>
+<body>
+    <form class="form-inline search-form js-search-form">
+        <div class="form-group">
+        </div>
+        
+      </form>
+  
+      <div class="js-card-container"></div>
+      <button type="button" class="btn btn-primary">More</button>
+<script src="./movie.js"></script>
+</body>
+</html>

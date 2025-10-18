@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+
+    #data-container {
+      margin-bottom: 30px;
+      min-height: 250px;
+      width: 100%;
+      max-width: 600px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      padding: 20px;
+      list-style: none;
+    }
+
+    #data-container li {
+      padding: 10px 14px;
+      border-bottom: 1px solid #eee;
+      font-size: 1rem;
+    }
+
+    #data-container li:last-child {
+      border-bottom: none;
+    }
+
+    #pagination {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    #pagination button {
+      padding: 8px 14px;
+      border: none;
+      background-color: #dee2e6;
+      color: #333;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    #pagination button:hover {
+      background-color: #adb5bd;
+      color: white;
+    }
+
+    #pagination .active {
+      background-color: #6c757d;
+      color: white;
+      font-weight: 600;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+    </style>
+</head>
+<body>
+    <ul id="data-container"></ul>
+    <div id="pagination"></div>
+    <script src="./prev-next.js" type="module"></script>
+</body>
+</html>
